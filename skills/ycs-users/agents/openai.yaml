@@ -1,0 +1,4 @@
+interface:
+  display_name: "YC 创始人知识库 · 用户访谈与需求验证"
+  short_description: "Build a 用户访谈与需求验证 using expert methodology"
+  default_prompt: "Use $ycs-users to build a practical 用户访谈与需求验证 for my situation."

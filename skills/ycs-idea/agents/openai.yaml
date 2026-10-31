@@ -1,0 +1,4 @@
+interface:
+  display_name: "YC 创始人知识库 · 创业想法筛选"
+  short_description: "Build a 创业想法筛选 using expert methodology"
+  default_prompt: "Use $ycs-idea to build a practical 创业想法筛选 for my situation."

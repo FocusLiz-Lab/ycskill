@@ -1,0 +1,4 @@
+interface:
+  display_name: "YC 创始人知识库 · 早期增长与留存"
+  short_description: "Build a 早期增长与留存 using expert methodology"
+  default_prompt: "Use $ycs-growth to build a practical 早期增长与留存 for my situation."

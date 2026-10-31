@@ -1,0 +1,246 @@
+{
+  "prefix": "ycs",
+  "repository": "ycskill",
+  "creator": "ycombinator",
+  "source_files": 1305,
+  "unique_sources": 825,
+  "modules": {
+    "learning-map": {
+      "matching_sources": 513,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 产品技术与AI/170807 杰夫·迪恩在YC AI的演讲.md",
+          "title": "170807 杰夫·迪恩在YC AI的演讲",
+          "url": "https://www.youtube.com/watch?v=HcStlHGpjN8",
+          "date": "2017-08-07",
+          "sha256": "5f13baf71b8821c7f9529abe3fa94162e2587baa47014f058409beb090364435",
+          "chars": 19887,
+          "excerpt": "其理念是，当前解决机器学习问题的方式——想必在座许多公司的同仁也是如此——通常是你拥有数据，拥有一些计算资源（如一批 GPU 卡），然后由一位人类机器学习专家说：“好吧，我将尝试这种类型的模型，使用这个学习率，并从该数据集进行迁移学习。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 创始人故事与访谈/260327 弗朗索瓦·肖莱：为何仅靠扩展不足以实现AGI.md",
+          "title": "260327 弗朗索瓦·肖莱：为何仅靠扩展不足以实现AGI",
+          "url": "https://www.youtube.com/watch?v=k2ZLQC8P7dc",
+          "date": "2026-03-27",
+          "sha256": "689b6ec5aeb5095b6c44bbefac519ed0baf73f56eb0d71ee05e8d3b6e95f626b",
+          "chars": 18192,
+          "excerpt": ">> 那么，对于那些想要用不同方法建立新实验室的 aspiring researchers（有志研究者），他们是否应该阅读 70 年代或 80 年代的研究论文，并深入研究那些如今投入较少的旧方法？"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 产品技术与AI/260528 推理、扩散模型、世界模型等 - YC论文俱乐部.md",
+          "title": "260528 推理、扩散模型、世界模型等 - YC论文俱乐部",
+          "url": "https://www.youtube.com/watch?v=wE1ZgJdt4uM",
+          "date": "2026-05-28",
+          "sha256": "b94fd182a61a51552b43dee69f64d07cc1dd1c951f69c3b6c6a374e7fe839141",
+          "chars": 22440,
+          "excerpt": "由于目前该领域确实像“狂野西部”一样混乱，存在许多不同的方法，因此真的没有时间逐一介绍不同世界模型方法所使用的各种技巧，但它们基本可以归为以下三类之一：第一类是通过显式启发式方法来防止坍缩，例如通过强制嵌入的潜在空间具有某种特殊的“健康性”。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "roadmap": {
+      "matching_sources": 514,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 创始人故事与访谈/230111 The Secrets To Setting Smarter Goals.md",
+          "title": "230111 The Secrets To Setting Smarter Goals",
+          "url": "https://www.youtube.com/watch?v=rE2XaBGHN2I",
+          "date": "2023-01-11",
+          "sha256": "9869ed496ca8bbfd54a73ff683750b07d2d090532a06a3f36fea4dc0440626ea",
+          "chars": 26572,
+          "excerpt": "are intentionally way easy to hit with the goal of blowing them out of the water right so say you know you can accomplish something in one week the sandbag version of the goal is to give yourself a month and then when you go around and you hit the goal you like look like a genius and what's funny is when you are working for the man when you are working at a company like office space you know you're in a cube Farm somewhere um it makes sense to sand bad goals and that's actually great career advi"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/190801 张雅伦 - 如何设定KPI和目标.md",
+          "title": "190801 张雅伦 - 如何设定KPI和目标",
+          "url": "https://www.youtube.com/watch?v=lL6GdUHIBsM",
+          "date": "2019-08-01",
+          "sha256": "278fd850f5654dd566e182230babf9285ba4063949fa1f10678f9dc3aaee4ba1",
+          "chars": 7163,
+          "excerpt": "其次，活跃用户——例如每周或每天使用一次产品，我们称之为周活跃用户（WAU）或日活跃用户（DAU）——虽然是一个较弱的指标，但也是衡量你是否提供价值的良好参考。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 产品技术与AI/260808 为什么机器人技术仍未解决，但可能很快就能实现 - YC论文俱乐部.md",
+          "title": "260808 为什么机器人技术仍未解决，但可能很快就能实现 - YC论文俱乐部",
+          "url": "https://www.youtube.com/watch?v=myDCd0hNqQU",
+          "date": "2026-08-08",
+          "sha256": "ad649b9969a2033d9dcd1d5b881458e713e4f39b89ef70c0beedecdf19556362",
+          "chars": 28124,
+          "excerpt": "如果你将这些视频模型部署到比如驾驶汽车的任务中，你在玩那些世界模型——比如 Jürgen Schmidhuber 的论文，或者 Dannigar Hafner 的 Dreamer V1、V2、V3、V4。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "idea": {
+      "matching_sources": 544,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 产品技术与AI/170316 Ideas, Products, Teams, and Execution with Dustin Moskovitz (How to Start a Startup 2014- Lecture 1).md",
+          "title": "170316 Ideas, Products, Teams, and Execution with Dustin Moskovitz (How to Start a Startup 2014- Lecture 1)",
+          "url": "https://www.youtube.com/watch?v=egJeFaIXZLo",
+          "date": "2017-03-16",
+          "sha256": "1f91670f8954998800aaf212212ada69dbb77996ff518edf12ceb51a8ade97f4",
+          "chars": 49621,
+          "excerpt": "How to Start a Startup is a series of video lectures, initially given at Stanford in Fall 2014."
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 创始人故事与访谈/250207 How To Get AI Startup Ideas.md",
+          "title": "250207 How To Get AI Startup Ideas",
+          "url": "https://www.youtube.com/watch?v=TANaRNMbYgk",
+          "date": "2025-02-07",
+          "sha256": "8b43459013a0db141919f456dbc46e07fc9ebec9e83b9ab93f859b2385d2ef16",
+          "chars": 31161,
+          "excerpt": "a very small idea that could be inconsequential but if you 10x it then how could the world change and I think Jared you had some really good example for this one I do and incidentally if you're looking for a startup idea what one thing you should definitely do is you should go and read or reread Paul Graham's essay called how to get startup ideas which is really kind of how definitive work on the on the topic and he talks about this concept called blinders where if you're looking for a startup i"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/180917 Female Founders Conference - Mountain View.md",
+          "title": "180917 Female Founders Conference - Mountain View",
+          "url": "https://www.youtube.com/watch?v=9jvdl24lAI4",
+          "date": "2018-09-17",
+          "sha256": "d80a393c8a6ab02b6f52fe672715148dbf2879ae905bb7d5c223e4e35681ccb9",
+          "chars": 177986,
+          "excerpt": "a really really focused problem that helped Society in some way and I'd been working at mission terrific companies in the past but the problem was just so wide I like couldn't grab my arms around it so I just wanted a really really focused problem that I could care about not just you know a year from now but a decade and like three decades from now and transportation in cities and urban planning turned out to be that and the number to my criteria was I wanted to work with my friends and that's s"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "users": {
+      "matching_sources": 487,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录01 创业基础与创始人方法/170421 如何与埃米特·谢尔进行用户访谈（2014年创业课程第16讲）.md",
+          "title": "170421 如何与埃米特·谢尔进行用户访谈（2014年创业课程第16讲）",
+          "url": "https://www.youtube.com/watch?v=lHs9hQBSoJU",
+          "date": "2017-04-21",
+          "sha256": "8cab3bb0f44a514de707bac756441658ac8c47ab5c549410c555a0fa24fb5200",
+          "chars": 13587,
+          "excerpt": "因为如果开始向用户询问具体功能，往往会起到反作用：用户通常认为自己知道想要什么，但这会导致“无马马车效应”（Horseless Carriage effect）——你得到的反馈是要求一匹更快的马，而不是设计出真正解决问题的方案。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/240829 How To Keep Your Users - Startup School.md",
+          "title": "240829 How To Keep Your Users - Startup School",
+          "url": "https://www.youtube.com/watch?v=VNxBZ7ka5J0",
+          "date": "2024-08-29",
+          "sha256": "98a7ea581aeca4dbedd4f4a6b8f0ecaf0fa069ceb370272b62ae7f1e7fc3a75c",
+          "chars": 30858,
+          "excerpt": "r nearly a decade uh and Google photos today serves well more than a billion users so I've made something that a lot of people want but I've also learned the very hard way how to know when you have not yet made something that people want okay so the key insight and the reason it's called cohort retention um is that we're going to track individual groups of new users or cohorts over time instead of trying to look at the user base or all of your customers kind of mixed together and make some infer"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/180912 苏海尔·多西 - 如何衡量你的产品.md",
+          "title": "180912 苏海尔·多西 - 如何衡量你的产品",
+          "url": "https://www.youtube.com/watch?v=MABmQhOlmJA",
+          "date": "2018-09-12",
+          "sha256": "93e178eaa96316a5e14142b45f086a17476dd680a1bb16a49f244d045f90f3ef",
+          "chars": 16620,
+          "excerpt": "因此，我想先问一个简单的问题，请大家快速举手示意：我将“用户”定义为任何使用你产品的人，无论该公司是付费客户还是免费用户，这并不重要——只要他们在你的产品中执行过某些操作即可。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "mvp": {
+      "matching_sources": 345,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/180917 Female Founders Conference - Mountain View.md",
+          "title": "180917 Female Founders Conference - Mountain View",
+          "url": "https://www.youtube.com/watch?v=9jvdl24lAI4",
+          "date": "2018-09-17",
+          "sha256": "d80a393c8a6ab02b6f52fe672715148dbf2879ae905bb7d5c223e4e35681ccb9",
+          "chars": 177986,
+          "excerpt": "nt as the company grows a CEO you're spending less of your time just building the product but you're building the product that is the company and that includes a lot of recruiting setting up teams correctly getting the culture right and at that point almost everyone was reporting in to me except for engineering and so we just decided to make that shift to see you at the time my co-founder came to me and said hey I think you should be CEO now and so we made that transition and then I ran the comp"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 创始人故事与访谈/190215 Ryan Hoover on Product Hunt's Acquisition and Lessons Learned About Launches with Dalton Caldwell.md",
+          "title": "190215 Ryan Hoover on Product Hunt's Acquisition and Lessons Learned About Launches with Dalton Caldwell",
+          "url": "https://www.youtube.com/watch?v=JaqUUAYi_Yo",
+          "date": "2019-02-15",
+          "sha256": "3fbb9eadc1c8316c107310df9fd57cdf693ca8c9fd7e98fe6622b7c7ff326043",
+          "chars": 57729,
+          "excerpt": "roduct tun which was always well I love discovering products there's uh like this cultural relevance and interest Within products and technology and more and more people are building products in fact in five years we're going to see a ridiculous number of products being built partly because it's more accessible it's easier you don't actually need any money to build anything anyone with the motivation and and internet access can like build something so um I'm going off on a tangent a little bit n"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 产品技术与AI/170316 Ideas, Products, Teams, and Execution with Dustin Moskovitz (How to Start a Startup 2014- Lecture 1).md",
+          "title": "170316 Ideas, Products, Teams, and Execution with Dustin Moskovitz (How to Start a Startup 2014- Lecture 1)",
+          "url": "https://www.youtube.com/watch?v=egJeFaIXZLo",
+          "date": "2017-03-16",
+          "sha256": "1f91670f8954998800aaf212212ada69dbb77996ff518edf12ceb51a8ade97f4",
+          "chars": 49621,
+          "excerpt": "How to Start a Startup is a series of video lectures, initially given at Stanford in Fall 2014."
+        }
+      ],
+      "status": "source_supported"
+    },
+    "growth": {
+      "matching_sources": 411,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录03 增长融资与规模化/170623 增长规模化 - Gustaf Alstromer（YC合伙人，前Airbnb员工）与Ed Baker（前Uber员工）.md",
+          "title": "170623 增长规模化 - Gustaf Alstromer（YC合伙人，前Airbnb员工）与Ed Baker（前Uber员工）",
+          "url": "https://www.youtube.com/watch?v=bYf43D4nUPk",
+          "date": "2017-06-23",
+          "sha256": "a675098ed93934fac78dbdce3868a2a2a4bf9c8b8f9fe8e987920ee560d44c09",
+          "chars": 10582,
+          "excerpt": "你提到了北极星指标（North Star），你说在 Uber 时是用车次数量来衡量，但你完全可以优化疯狂的留存率和零增长，或者只关注新用户增长、新骑手增长，甚至出现糟糕的留存率。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录03 增长融资与规模化/170323 Alex Schultz谈增长（2014年如何创办初创企业 第6讲）.md",
+          "title": "170323 Alex Schultz谈增长（2014年如何创办初创企业 第6讲）",
+          "url": "https://www.youtube.com/watch?v=vJqlG5ytLDs",
+          "date": "2017-03-23",
+          "sha256": "61c3d5f559c6857293f511d91360b48a87a68e6491dd04c94de69427f88cb5e7",
+          "chars": 17919,
+          "excerpt": "关于“魔法时刻”，有两个视频链接：一个是奇莫斯（Chimoth）谈论增长的视频，他是 Facebook 增长团队的创始人；另一个是我朋友娜奥米（Naomi）和我在四年前 F8 大会上讨论当时我们如何思考增长的演讲。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/180912 古斯塔夫·阿尔斯特罗默 - 如何获取用户并实现增长.md",
+          "title": "180912 古斯塔夫·阿尔斯特罗默 - 如何获取用户并实现增长",
+          "url": "https://www.youtube.com/watch?v=T9ikpoF2GH0",
+          "date": "2018-09-12",
+          "sha256": "a8cb0f9ff429f2f8d47565026ec431322740e241d6fd0f94cffcd4c63530d1f0",
+          "chars": 16153,
+          "excerpt": "由于大多数用户使用电脑访问Facebook，他们没有预料到2010-2011年间发生的巨大转变：人们开始使用智能手机，Facebook也将其整个团队转向移动端，甚至为工程师开设了大型培训课程，专门学习移动端开发。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "founder-review": {
+      "matching_sources": 578,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/180917 Female Founders Conference - Mountain View.md",
+          "title": "180917 Female Founders Conference - Mountain View",
+          "url": "https://www.youtube.com/watch?v=9jvdl24lAI4",
+          "date": "2018-09-17",
+          "sha256": "d80a393c8a6ab02b6f52fe672715148dbf2879ae905bb7d5c223e4e35681ccb9",
+          "chars": 177986,
+          "excerpt": "so I'll introduce the fine panelists soon so I'm gonna be asking question them questions I'm talking about applications of startup advice we often give to YC founders and then we're going to do some Q&A from the audience afterwards so please queue that up while we're talking all right so I'll start with Christina so Christina is a CEO and founder of vanta welcome Christina and then Tiffany who's a co-founder of remix and then Ashley who is the founder to you a gem note thank you alright please t"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录05 创业学校与活动/240927 How To Find A Co-Founder - Startup School.md",
+          "title": "240927 How To Find A Co-Founder - Startup School",
+          "url": "https://www.youtube.com/watch?v=Fk9BCr5pLTU",
+          "date": "2024-09-27",
+          "sha256": "485d3a6f2c87d24bd91421226b5778936cd55c9dfbed4f0c5b95a8b41cce6edb",
+          "chars": 21217,
+          "excerpt": "you're not an engineer I don't think you can do this and I think you should really focus your time on trying to find a great technical co-founder um to start the company with okay so let me give you an example of when YC combinator funded a single founder that worked out really well it was Drew hon the founder of Dropbox so Drew applied to YC as a single founder and he was actually initially rejected and told to go get a co-founder so he did bring on a co-founder a great co-founder a rash but D"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录03 增长融资与规模化/180308 Elad Gil and Pejman Nozad - Startup Investor School Day 3.md",
+          "title": "180308 Elad Gil and Pejman Nozad - Startup Investor School Day 3",
+          "url": "https://www.youtube.com/watch?v=VThN7kpjRpM",
+          "date": "2018-03-08",
+          "sha256": "f9867b98ec4a5f9e6929039bf3180141b8a501dab380812a5139e19412beea5f",
+          "chars": 66169,
+          "excerpt": "How do you find these founders, what do you look for into these founders, and you know, although a lot of founders founders are have different background, different families, histories, different religion, and so on."
+        }
+      ],
+      "status": "source_supported"
+    }
+  },
+  "policy": "One source per video ID/article URL; complete Chinese preferred, English fallback; speakers require verification.",
+  "gaps": [
+    "Automatic topic matches are a navigation aid, not proof of a doctrine.",
+    "Interview speaker attribution must be verified before quoting a named person.",
+    "Initial library contains bounded source excerpts, not AI-distilled conclusions."
+  ]
+}

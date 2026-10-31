@@ -1,0 +1,4 @@
+interface:
+  display_name: "YC 创始人知识库工具箱"
+  short_description: "YC 创始人知识库 expert workflow router"
+  default_prompt: "Use $ycs to route and solve my 创业验证与早期增长 problem."

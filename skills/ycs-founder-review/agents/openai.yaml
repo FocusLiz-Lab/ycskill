@@ -1,0 +1,4 @@
+interface:
+  display_name: "YC 创始人知识库 · 创业案例复盘"
+  short_description: "Build a 创业案例复盘 using expert methodology"
+  default_prompt: "Use $ycs-founder-review to build a practical 创业案例复盘 for my situation."

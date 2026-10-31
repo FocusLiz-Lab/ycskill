@@ -1,0 +1,4 @@
+interface:
+  display_name: "YC 创始人知识库 · 最小产品与实验"
+  short_description: "Build a 最小产品与实验 using expert methodology"
+  default_prompt: "Use $ycs-mvp to build a practical 最小产品与实验 for my situation."
